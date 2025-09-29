@@ -13,4 +13,4 @@ EXPOSE 5000
 RUN useradd -m appuser
 USER appuser
 
-CMD ["gunicorn", "--bind", "0.0.0.0:5000", "app,py"]
+CMD ["gunicorn", "--bind", "0.0.0.0:5000", "app:app"]
